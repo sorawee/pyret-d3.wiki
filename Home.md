@@ -11,8 +11,9 @@ This also has floating points as the edges.
 _Current issues_: ends of the graph disappear
 
 2) **Regtangular hyperbola** has one undefined point and the graph approach + and - infinity.
+This also has rational numbers as the edges.
 
-     J.xy-plot(1 / _, -3, 3, -3, 3)
+     J.xy-plot(1 / _, -10 / 3, 10 / 3, -10 / 3, 10 / 3)
 
 3) **Step function** is discontinuous.
 
