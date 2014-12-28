@@ -7,8 +7,6 @@ This also has floating points as the edges.
 
     J.xy-plot(lam(x): (-1 * (x * x)) + 2 end, -3.1, 3.1, -1, 1)
 
-_Current issues_: ends of the graph disappear
-
 2) **Regtangular hyperbola** has one undefined point and the graph approach + and - infinity.
 This also has rational numbers as the edges.
 
