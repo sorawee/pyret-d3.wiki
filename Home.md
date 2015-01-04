@@ -3,12 +3,12 @@ Welcome to the pyret-d3 wiki!
 Here are some interesting test cases:
 
 1) **Parabola** which is continuous but is discontinuous in the view.
-This also has floating points as the edges.
+This also has floating points as the boundaries.
 
     J.xy-plot(lam(x): (-1 * (x * x)) + 2 end, -3.1, 3.1, -1, 1)
 
 2) **Regtangular hyperbola** has one undefined point and the graph approach + and - infinity.
-This also has rational numbers as the edges.
+This also has rational numbers as the boundaries.
 
     J.xy-plot(1 / _, -10 / 3, 10 / 3, -10 / 3, 10 / 3)
 
