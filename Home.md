@@ -5,7 +5,7 @@ Here are some interesting test cases:
 1) **Parabola** which is continuous but is discontinuous in the view.
 This also has floating points as the boundaries.
 
-    J.xy-plot(lam(x): (-1 * (x * x)) + 2 end, -3.1, 3.1, -1, 1)
+    J.xy-plot(lam(x): (-1 * (x * x)) + 2 end, -3.1, 3.1, -1.1, 1.1)
 
 2) **Regtangular hyperbola** has one undefined point and the graph approach + and - infinity.
 This also has rational numbers as the boundaries.
