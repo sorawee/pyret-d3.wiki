@@ -36,7 +36,7 @@ This also has rational numbers as the boundaries.
 
     xy-plot(lam(x): num-sin(1 / x) end, I.red).plot(-1, 1, -1, 1)
 
-_Current issues_: xy-plot takes long time to plot this. It also can't plot the middle part of the graph.
+_Current issues_: xy-plot takes long time to plot this.
 
 7) **Exponential**
 
